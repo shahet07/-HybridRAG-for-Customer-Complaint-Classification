@@ -1,0 +1,9 @@
+streamlit==1.32.2
+faiss-cpu==1.8.0
+scikit-learn==1.4.1.post1
+pandas==2.2.1
+numpy==1.26.4
+sentence-transformers==2.5.1
+ollama==0.1.7
+pydantic==2.6.4
+python-dotenv==1.0.1

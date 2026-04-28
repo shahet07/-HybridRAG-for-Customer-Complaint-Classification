@@ -1,0 +1,101 @@
+complaint_text,category,urgency,resolution
+I was charged twice for my subscription this month. This is unacceptable.,Billing,High,Refund issued
+My app keeps crashing every time I try to upload a profile picture.,Technical Support,Medium,Issue escalated to engineering
+I cannot log into my account. It says invalid password but I know it's right.,Account Management,High,Password reset link sent
+The new UI update is really confusing. I can't find the settings menu anymore.,Product Feedback,Low,Feedback logged
+I ordered a laptop 2 weeks ago and it's still not here. Tracking hasn't updated.,Shipping & Delivery,Critical,Replacement shipped
+Why did my monthly bill increase by $5 without any notice?,Billing,Medium,Agent explained policy
+The audio quality on the video calls is terrible since the last update.,Technical Support,High,Issue escalated to engineering
+I want to change the email address associated with my account.,Account Management,Low,Agent explained policy
+Please add a dark mode option. The bright white is hurting my eyes.,Product Feedback,Low,Feedback logged
+My package arrived damaged. The box was torn and the product is dented.,Shipping & Delivery,High,Replacement shipped
+I didn't authorize this transaction of $49.99 on my account.,Billing,Critical,Refund issued
+The website is completely down for me. I'm getting a 500 internal server error.,Technical Support,Critical,Issue escalated to engineering
+How do I delete my account permanently?,Account Management,Medium,Agent explained policy
+"I love the new features, but it would be great if we could export the reports to PDF.",Product Feedback,Low,Feedback logged
+The delivery driver left my package in the rain. It's completely soaked.,Shipping & Delivery,High,Replacement shipped
+Can I get a prorated refund if I cancel in the middle of the month?,Billing,Low,Agent explained policy
+My Bluetooth headphones won't connect to the app anymore.,Technical Support,Medium,System restart advised
+I accidentally created two accounts and need to merge them.,Account Management,Medium,Issue escalated to engineering
+The mobile app drains my battery really fast. Please fix this.,Product Feedback,Medium,Feedback logged
+My tracking number says delivered but there's nothing on my porch.,Shipping & Delivery,Critical,Issue escalated to engineering
+Why did my monthly bill increase by $5 without any notice? (Instance 1),Billing,Medium,Agent explained policy
+The audio quality on the video calls is terrible since the last update. (Instance 2),Technical Support,High,Issue escalated to engineering
+I ordered a laptop 2 weeks ago and it's still not here. Tracking hasn't updated. (Instance 3),Shipping & Delivery,Critical,Replacement shipped
+How do I delete my account permanently? (Instance 4),Account Management,Medium,Agent explained policy
+How do I delete my account permanently? (Instance 4) (Instance 5),Account Management,Medium,Agent explained policy
+I didn't authorize this transaction of $49.99 on my account. (Instance 6),Billing,Critical,Refund issued
+The mobile app drains my battery really fast. Please fix this. (Instance 7),Product Feedback,Medium,Feedback logged
+"I love the new features, but it would be great if we could export the reports to PDF. (Instance 8)",Product Feedback,Low,Feedback logged
+I ordered a laptop 2 weeks ago and it's still not here. Tracking hasn't updated. (Instance 9),Shipping & Delivery,Critical,Replacement shipped
+I want to change the email address associated with my account. (Instance 10),Account Management,Low,Agent explained policy
+I accidentally created two accounts and need to merge them. (Instance 11),Account Management,Medium,Issue escalated to engineering
+Why did my monthly bill increase by $5 without any notice? (Instance 1) (Instance 12),Billing,Medium,Agent explained policy
+The mobile app drains my battery really fast. Please fix this. (Instance 13),Product Feedback,Medium,Feedback logged
+I want to change the email address associated with my account. (Instance 14),Account Management,Low,Agent explained policy
+I ordered a laptop 2 weeks ago and it's still not here. Tracking hasn't updated. (Instance 3) (Instance 15),Shipping & Delivery,Critical,Replacement shipped
+The mobile app drains my battery really fast. Please fix this. (Instance 7) (Instance 16),Product Feedback,Medium,Feedback logged
+Why did my monthly bill increase by $5 without any notice? (Instance 1) (Instance 17),Billing,Medium,Agent explained policy
+Why did my monthly bill increase by $5 without any notice? (Instance 1) (Instance 18),Billing,Medium,Agent explained policy
+The mobile app drains my battery really fast. Please fix this. (Instance 13) (Instance 19),Product Feedback,Medium,Feedback logged
+I cannot log into my account. It says invalid password but I know it's right. (Instance 20),Account Management,High,Password reset link sent
+I cannot log into my account. It says invalid password but I know it's right. (Instance 20) (Instance 21),Account Management,High,Password reset link sent
+I accidentally created two accounts and need to merge them. (Instance 22),Account Management,Medium,Issue escalated to engineering
+The website is completely down for me. I'm getting a 500 internal server error. (Instance 23),Technical Support,Critical,Issue escalated to engineering
+The new UI update is really confusing. I can't find the settings menu anymore. (Instance 24),Product Feedback,Low,Feedback logged
+Why did my monthly bill increase by $5 without any notice? (Instance 1) (Instance 25),Billing,Medium,Agent explained policy
+Can I get a prorated refund if I cancel in the middle of the month? (Instance 26),Billing,Low,Agent explained policy
+My tracking number says delivered but there's nothing on my porch. (Instance 27),Shipping & Delivery,Critical,Issue escalated to engineering
+The mobile app drains my battery really fast. Please fix this. (Instance 13) (Instance 19) (Instance 28),Product Feedback,Medium,Feedback logged
+Please add a dark mode option. The bright white is hurting my eyes. (Instance 29),Product Feedback,Low,Feedback logged
+My tracking number says delivered but there's nothing on my porch. (Instance 30),Shipping & Delivery,Critical,Issue escalated to engineering
+I ordered a laptop 2 weeks ago and it's still not here. Tracking hasn't updated. (Instance 3) (Instance 15) (Instance 31),Shipping & Delivery,Critical,Replacement shipped
+The mobile app drains my battery really fast. Please fix this. (Instance 7) (Instance 16) (Instance 32),Product Feedback,Medium,Feedback logged
+I cannot log into my account. It says invalid password but I know it's right. (Instance 20) (Instance 33),Account Management,High,Password reset link sent
+I didn't authorize this transaction of $49.99 on my account. (Instance 34),Billing,Critical,Refund issued
+The website is completely down for me. I'm getting a 500 internal server error. (Instance 23) (Instance 35),Technical Support,Critical,Issue escalated to engineering
+I didn't authorize this transaction of $49.99 on my account. (Instance 36),Billing,Critical,Refund issued
+"I love the new features, but it would be great if we could export the reports to PDF. (Instance 37)",Product Feedback,Low,Feedback logged
+How do I delete my account permanently? (Instance 38),Account Management,Medium,Agent explained policy
+My tracking number says delivered but there's nothing on my porch. (Instance 30) (Instance 39),Shipping & Delivery,Critical,Issue escalated to engineering
+I want to change the email address associated with my account. (Instance 40),Account Management,Low,Agent explained policy
+How do I delete my account permanently? (Instance 4) (Instance 5) (Instance 41),Account Management,Medium,Agent explained policy
+The mobile app drains my battery really fast. Please fix this. (Instance 13) (Instance 19) (Instance 42),Product Feedback,Medium,Feedback logged
+Why did my monthly bill increase by $5 without any notice? (Instance 1) (Instance 43),Billing,Medium,Agent explained policy
+I accidentally created two accounts and need to merge them. (Instance 44),Account Management,Medium,Issue escalated to engineering
+Please add a dark mode option. The bright white is hurting my eyes. (Instance 29) (Instance 45),Product Feedback,Low,Feedback logged
+I didn't authorize this transaction of $49.99 on my account. (Instance 46),Billing,Critical,Refund issued
+I accidentally created two accounts and need to merge them. (Instance 47),Account Management,Medium,Issue escalated to engineering
+Please add a dark mode option. The bright white is hurting my eyes. (Instance 29) (Instance 48),Product Feedback,Low,Feedback logged
+How do I delete my account permanently? (Instance 4) (Instance 49),Account Management,Medium,Agent explained policy
+I want to change the email address associated with my account. (Instance 40) (Instance 50),Account Management,Low,Agent explained policy
+"I love the new features, but it would be great if we could export the reports to PDF. (Instance 51)",Product Feedback,Low,Feedback logged
+I want to change the email address associated with my account. (Instance 10) (Instance 52),Account Management,Low,Agent explained policy
+How do I delete my account permanently? (Instance 4) (Instance 5) (Instance 53),Account Management,Medium,Agent explained policy
+Please add a dark mode option. The bright white is hurting my eyes. (Instance 29) (Instance 54),Product Feedback,Low,Feedback logged
+My tracking number says delivered but there's nothing on my porch. (Instance 30) (Instance 55),Shipping & Delivery,Critical,Issue escalated to engineering
+Please add a dark mode option. The bright white is hurting my eyes. (Instance 29) (Instance 54) (Instance 56),Product Feedback,Low,Feedback logged
+The website is completely down for me. I'm getting a 500 internal server error. (Instance 23) (Instance 57),Technical Support,Critical,Issue escalated to engineering
+"I love the new features, but it would be great if we could export the reports to PDF. (Instance 37) (Instance 58)",Product Feedback,Low,Feedback logged
+Why did my monthly bill increase by $5 without any notice? (Instance 1) (Instance 17) (Instance 59),Billing,Medium,Agent explained policy
+How do I delete my account permanently? (Instance 4) (Instance 5) (Instance 60),Account Management,Medium,Agent explained policy
+The website is completely down for me. I'm getting a 500 internal server error. (Instance 23) (Instance 35) (Instance 61),Technical Support,Critical,Issue escalated to engineering
+Please add a dark mode option. The bright white is hurting my eyes. (Instance 29) (Instance 54) (Instance 62),Product Feedback,Low,Feedback logged
+I didn't authorize this transaction of $49.99 on my account. (Instance 36) (Instance 63),Billing,Critical,Refund issued
+How do I delete my account permanently? (Instance 4) (Instance 64),Account Management,Medium,Agent explained policy
+The mobile app drains my battery really fast. Please fix this. (Instance 7) (Instance 65),Product Feedback,Medium,Feedback logged
+Please add a dark mode option. The bright white is hurting my eyes. (Instance 29) (Instance 48) (Instance 66),Product Feedback,Low,Feedback logged
+How do I delete my account permanently? (Instance 4) (Instance 5) (Instance 41) (Instance 67),Account Management,Medium,Agent explained policy
+"I love the new features, but it would be great if we could export the reports to PDF. (Instance 68)",Product Feedback,Low,Feedback logged
+I didn't authorize this transaction of $49.99 on my account. (Instance 69),Billing,Critical,Refund issued
+"I love the new features, but it would be great if we could export the reports to PDF. (Instance 8) (Instance 70)",Product Feedback,Low,Feedback logged
+Please add a dark mode option. The bright white is hurting my eyes. (Instance 29) (Instance 48) (Instance 66) (Instance 71),Product Feedback,Low,Feedback logged
+I didn't authorize this transaction of $49.99 on my account. (Instance 69) (Instance 72),Billing,Critical,Refund issued
+I want to change the email address associated with my account. (Instance 40) (Instance 73),Account Management,Low,Agent explained policy
+"I love the new features, but it would be great if we could export the reports to PDF. (Instance 37) (Instance 74)",Product Feedback,Low,Feedback logged
+I accidentally created two accounts and need to merge them. (Instance 75),Account Management,Medium,Issue escalated to engineering
+Please add a dark mode option. The bright white is hurting my eyes. (Instance 29) (Instance 54) (Instance 62) (Instance 76),Product Feedback,Low,Feedback logged
+I want to change the email address associated with my account. (Instance 77),Account Management,Low,Agent explained policy
+My tracking number says delivered but there's nothing on my porch. (Instance 27) (Instance 78),Shipping & Delivery,Critical,Issue escalated to engineering
+The mobile app drains my battery really fast. Please fix this. (Instance 7) (Instance 16) (Instance 79),Product Feedback,Medium,Feedback logged
+My Bluetooth headphones won't connect to the app anymore. (Instance 80),Technical Support,Medium,System restart advised
